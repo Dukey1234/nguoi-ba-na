@@ -30,11 +30,11 @@ export default function Home() {
 
       <section className="mx-auto max-w-6xl px-4 py-6">
         <h2 className="text-3xl font-bold text-forest mb-1">Mục lục 9 chương</h2>
-        <p className="text-ink/70 mb-5">Chọn một chương để bắt đầu khám phá.</p>
+        <p className="text-ink/70 mb-5">Chọn một chương để bắt đầu.</p>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {CHAPTERS.map((c) => (
             <Link key={c.n} to={c.to || `/chuong/${c.slug}`} className="card group overflow-hidden flex hover:-translate-y-1 transition">
-              <div className="w-28 shrink-0 bg-paper2 flex items-center justify-center"><img src={A(c.img)} alt="" loading="lazy" className="h-full w-full object-cover" /></div>
+              <div className="w-28 shrink-0 bg-paper2 flex items-center justify-center p-2"><img src={A(c.img)} alt="" loading="lazy" className={c.kind === 'A' ? 'max-h-24 w-full object-contain' : 'h-24 w-full rounded-lg object-cover'} /></div>
               <div className="p-4">
                 <span className={'inline-block rounded-full bg-blush px-2.5 text-sm font-bold ' + (c.color === 'forest' ? 'text-forest' : 'text-earth')}>{String(c.n).padStart(2, '0')}</span>
                 <h3 className="mt-1 text-lg font-semibold group-hover:text-earth">{c.title}</h3>
@@ -44,13 +44,13 @@ export default function Home() {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 py-10 grid gap-5 md:grid-cols-3">
-        {[['📖', 'Thư viện sách điện tử', 'Cuốn ấn phẩm chính dạng lật trang, có nút tải PDF khổ dọc A4.', '/sach'],
-          ['🎶', 'Các bài hát dân ca', '3 cuốn dân ca Bahnar: Tiếng Ba Na, Tiếng Việt, Tiếng Anh.', '/van-hoa/dan-ca'],
-          ['📚', 'Truyện cổ', 'Chuyện nàng Yăk và Con ma ăn cắp – bản song ngữ.', '/van-hoa/truyen-co']].map(([i, t, d, to]) => (
+        {[['📖', 'Thư viện sách điện tử', 'Ấn phẩm “Người Ba Na ở Quảng Ngãi” và bản PDF khổ dọc A4.', '/sach'],
+          ['🎶', 'Các bài hát dân ca', 'Dân ca Bahnar: Tiếng Ba Na, Tiếng Việt, Tiếng Anh.', '/van-hoa/dan-ca'],
+          ['📚', 'Truyện cổ', 'Chuyện nàng Yăk và Con ma ăn cắp.', '/van-hoa/truyen-co']].map(([i, t, d, to]) => (
           <Link key={t} to={to} className="card p-5 hover:-translate-y-1 transition"><div className="text-3xl">{i}</div><h3 className="mt-2 text-xl font-semibold text-earth">{t}</h3><p className="text-ink/75">{d}</p></Link>))}
         <Link to="/van-hoa/nhac-cu/dan-trung" className="md:col-span-3 card overflow-hidden grid md:grid-cols-[220px_1fr] items-center bg-[#fff6dc]">
           <img src={A('art/trung.webp')} alt="Đàn T'rưng" className="h-44 w-full object-contain py-2" />
-          <div className="p-5"><h3 className="text-2xl font-semibold text-earth">Đàn T'rưng</h3><p>Trọn bộ 5 video: giới thiệu, sự tích, hòa tấu và độc tấu. Bấm để xem.</p></div>
+          <div className="p-5"><h3 className="text-2xl font-semibold text-earth">Đàn T'rưng</h3><p>Xem 5 video về đàn T'rưng.</p></div>
         </Link>
       </section>
     </div>

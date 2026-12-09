@@ -8,51 +8,51 @@ export const INTRO = [
 export const GROUPS = ['Konkơđeh', 'Kriem', 'Jơlơng', 'Rơngao', 'Bơnâm', 'Roh', 'Gơlar', 'Tơlô']
 
 export const CHAPTERS = [
-  { n: 1, slug: 'ngon-ngu-ten-goi', title: 'Ngôn ngữ và tên gọi', img: 'art/hoc-nhom.webp', color: 'earth', page: 4 },
-  { n: 2, slug: 'dia-ban-cu-tru', title: 'Địa bàn cư trú', img: 'art/ruong-bac-thang.webp', color: 'forest', page: 7 },
-  { n: 3, slug: 'to-chuc-cong-dong', title: 'Tổ chức cộng đồng', img: 'art/gia-lang.webp', color: 'earth', page: 11 },
-  { n: 4, slug: 'kinh-te', title: 'Đặc điểm kinh tế', img: 'art/det-vai.webp', color: 'forest', page: 13 },
-  { n: 5, slug: 'kien-truc', title: 'Kiến trúc', img: 'art/nha-rong.webp', color: 'earth', page: 13 },
-  { n: 6, slug: 'hon-nhan-gia-dinh', title: 'Hôn nhân gia đình', img: 'art/cap-doi.webp', color: 'forest', page: 19 },
-  { n: 7, slug: 'van-hoa-nghe-thuat', title: 'Văn hóa – Nghệ thuật', img: 'art/xoang-cay.webp', color: 'earth', page: 21, to: '/van-hoa' },
-  { n: 8, slug: 'trang-phuc', title: 'Trang phục', img: 'art/trang-phuc.webp', color: 'forest', page: 47 },
-  { n: 9, slug: 'am-thuc', title: 'Ẩm thực', img: 'art/cay-vang.webp', color: 'earth', page: 47 },
+  { n: 1, slug: 'ngon-ngu-ten-goi', title: 'Ngôn ngữ và tên gọi', img: 'art/hoc-nhom.webp', kind: 'B', color: 'earth', page: 4 },
+  { n: 2, slug: 'dia-ban-cu-tru', title: 'Địa bàn cư trú', img: 'art/ruong-bac-thang.webp', kind: 'B', color: 'forest', page: 7 },
+  { n: 3, slug: 'to-chuc-cong-dong', title: 'Tổ chức cộng đồng', img: 'art/gia-lang.webp', kind: 'B', color: 'earth', page: 11 },
+  { n: 4, slug: 'kinh-te', title: 'Đặc điểm kinh tế', img: 'art/det-vai.webp', kind: 'B', color: 'forest', page: 13 },
+  { n: 5, slug: 'kien-truc', title: 'Kiến trúc', img: 'art/nha-rong.webp', kind: 'A', color: 'earth', page: 13 },
+  { n: 6, slug: 'hon-nhan-gia-dinh', title: 'Hôn nhân gia đình', img: 'art/cap-doi.webp', kind: 'B', color: 'forest', page: 19 },
+  { n: 7, slug: 'van-hoa-nghe-thuat', title: 'Văn hóa – Nghệ thuật', img: 'art/xoang-cay.webp', kind: 'A', color: 'earth', page: 21, to: '/van-hoa' },
+  { n: 8, slug: 'trang-phuc', title: 'Trang phục', img: 'art/trang-phuc.webp', kind: 'A', color: 'forest', page: 47 },
+  { n: 9, slug: 'am-thuc', title: 'Ẩm thực', img: 'art/cay-vang.webp', kind: 'A', color: 'earth', page: 47 },
 ]
 
 export const NAMES = [
-  { n: 'A Nhong', g: 'Nam', note: 'Tên nam có tiền tố A. Ví dụ lấy từ sách.' },
-  { n: 'Y Hên', g: 'Nữ', note: 'Tên nữ có tiền tố Y. Ví dụ lấy từ sách.' },
-  { n: 'A Thưn', g: 'Nam', note: 'Cậu bé tinh nghịch trong truyện cổ “Con ma ăn cắp”.' },
-  { n: 'Y Yăk', g: 'Nữ', note: 'Nàng Yăk trong truyện cổ “Chuyện nàng Yăk”.' },
+  { n: 'A Nhong', g: 'Nam', note: 'Nam là A. Ví dụ: A Nhong.' },
+  { n: 'Y Hên', g: 'Nữ', note: 'Nữ là Y. Ví dụ: Y Hên.' },
+  { n: 'A Thưn', g: 'Nam', note: 'Nhân vật trong truyện cổ “Con ma ăn cắp”.' },
+  { n: 'Y Yăk', g: 'Nữ', note: 'Nhân vật trong truyện cổ “Chuyện nàng Yăk”.' },
 ]
 
 export const INSTRUMENTS = [
-  { id: 'tu-va', name: 'Tù và', img: 'art/tu-va.webp', text: 'Nhạc cụ thổi, âm thanh vang xa, thường dùng để báo hiệu trong làng và trong các dịp sinh hoạt cộng đồng.' },
-  { id: 'trong', name: 'Trống nhỏ', img: 'art/trong.webp', text: 'Nhạc cụ gõ gọn nhẹ, tạo nhịp cho điệu múa, lời hát và các buổi sinh hoạt vui chơi.' },
-  { id: 'trung', name: "Đàn T'rưng", img: 'art/trung.webp', text: 'Nhạc cụ làm từ các ống tre nứa dài ngắn khác nhau, xếp trên giá. Xem trọn bộ video tại trang riêng.', to: '/van-hoa/nhac-cu/dan-trung' },
-  { id: 'klong-put', name: "Đàn K'lông pút", img: 'art/klong-put.webp', text: 'Nhạc cụ bằng ống tre với những ống dài ngắn khác nhau, tạo nên âm thanh trầm bổng đặc trưng.', vid: 'klong' },
-  { id: 'cong-chieng', name: 'Cồng chiêng', img: 'art/cong-chieng.webp', text: 'Nhạc cụ tiêu biểu của người Ba Na với kết cấu đa dạng, vang lên trong lễ hội và sinh hoạt cộng đồng.', vid: 'cong-chieng' },
+  { id: 'tu-va', name: 'Tù và', img: 'art/tu-va.webp', text: 'Nhạc cụ đặc trưng của người Ba Na.' },
+  { id: 'trong', name: 'Trống nhỏ', img: 'art/trong.webp', text: 'Nhạc cụ đặc trưng của người Ba Na.' },
+  { id: 'trung', name: "Đàn T'rưng", img: 'art/trung.webp', text: 'Nhạc cụ đặc trưng của người Ba Na. Xem bộ video ở trang riêng.', to: '/van-hoa/nhac-cu/dan-trung' },
+  { id: 'klong-put', name: "Đàn K'lông pút", img: 'art/klong-put.webp', text: 'Nhạc cụ đặc trưng của người Ba Na.' },
+  { id: 'cong-chieng', name: 'Cồng chiêng', img: 'art/cong-chieng.webp', text: 'Cồng, chiêng với kết cấu đa dạng – nhạc cụ đặc trưng của người Ba Na.' },
 ]
 
-const V = (id, title, desc) => ({ id, title, desc, src: `video/${id}.mp4`, poster: `video/${id}.jpg` })
+const V = (id, title) => ({ id, title, src: `video/${id}.mp4`, poster: `video/${id}.jpg` })
 export const TRUNG_VIDEOS = [
-  V('gioi-thieu-trung', "Giới thiệu Đàn T'rưng", "Tìm hiểu cấu tạo và âm thanh của đàn T'rưng."),
-  V('trung-kok', "Giới thiệu Đàn T'rưng Kok", "Một dạng đàn T'rưng được giới thiệu trong bộ tư liệu."),
-  V('su-tich-trung', "Sự tích Đàn T'rưng", "Câu chuyện kể về nguồn gốc của cây đàn T'rưng."),
-  V('hoa-tau-trung', "Hòa tấu T'rưng", "Tiết mục hòa tấu đàn T'rưng."),
-  V('doc-tau-trung-mua-hai-qua', "Độc tấu T'rưng – Mùa hái quả", "Tiết mục độc tấu đàn T'rưng bản “Mùa hái quả”."),
+  V('gioi-thieu-trung', "Giới thiệu Đàn T'rưng"),
+  V('trung-kok', "Giới thiệu Đàn T'rưng Kok"),
+  V('su-tich-trung', "Sự tích Đàn T'rưng"),
+  V('hoa-tau-trung', "Hòa tấu T'rưng"),
+  V('doc-tau-trung-mua-hai-qua', "Độc tấu T'rưng – Mùa hái quả"),
 ]
 export const OTHER_VIDEOS = [
   { group: "Đàn K'lông pút", items: [
-    V('gioi-thieu-klong-put', "Giới thiệu Đàn K'lông pút", "Tìm hiểu về đàn K'lông pút."),
-    V('doc-tau-klong-put', "Độc tấu Đàn K'lông pút", "Tiết mục độc tấu."),
-    V('hoa-tau-klong-put', "Hòa tấu K'lông pút", "Tiết mục hòa tấu.") ] },
+    V('gioi-thieu-klong-put', "Giới thiệu Đàn K'lông pút"),
+    V('doc-tau-klong-put', "Độc tấu Đàn K'lông pút"),
+    V('hoa-tau-klong-put', "Hòa tấu K'lông pút") ] },
   { group: 'Cồng chiêng & nhạc cụ khác', items: [
-    V('cong-chieng', 'Giới thiệu Cồng chiêng', 'Cồng chiêng trong đời sống người Ba Na.'),
-    V('dinh-tut', 'Giới thiệu Đinh Tut', 'Nhạc cụ Đinh Tut.'),
-    V('ro-mam', 'Giới thiệu Đàn Rọ mâm', 'Nhạc cụ Rọ mâm.'),
-    V('dan-da', 'Giới thiệu Đàn đá', 'Đàn đá.'),
-    V('doc-tau-ting-ning', 'Độc tấu Đàn Ting ning', 'Tiết mục độc tấu Ting ning.') ] },
+    V('cong-chieng', 'Giới thiệu Cồng chiêng'),
+    V('dinh-tut', 'Giới thiệu Đinh Tut'),
+    V('ro-mam', 'Giới thiệu Đàn Rọ mâm'),
+    V('dan-da', 'Giới thiệu Đàn đá'),
+    V('doc-tau-ting-ning', 'Độc tấu Đàn Ting ning') ] },
 ]
 
 export const BOOKS = {
@@ -78,7 +78,7 @@ export const QUIZ = [
   { q: 'Người Ba Na trao đổi hàng hóa theo nguyên tắc nào?', a: ['Hàng đổi hàng', 'Chỉ dùng tiền giấy', 'Chỉ dùng vàng', 'Không bao giờ trao đổi'], c: 0, e: 'Việc mua bán theo nguyên tắc hàng đổi hàng, định giá bằng gà, rìu, gùi thóc, lợn, ché, chiêng...' },
   { q: 'Trong gia đình người Ba Na, hình thức hôn nhân phổ biến là gì?', a: ['Một vợ một chồng', 'Nhiều vợ', 'Nhiều chồng', 'Không kết hôn'], c: 0, e: 'Hôn nhân một vợ một chồng từ lâu đã phổ biến và bền vững.' },
   { q: "“Krung ktum” trong phong tục hôn nhân của người Ba Na có nghĩa là gì?", a: ['Dòng họ', 'Một loại lễ hội', 'Một nhạc cụ', 'Một món ăn'], c: 0, e: 'Người Ba Na theo nguyên tắc ngoại hôn dòng họ: hai người cùng krung ktum (dòng họ) thì khó kết hôn.' },
-  { q: "Đàn T'rưng được làm chủ yếu từ vật liệu nào?", a: ['Ống tre nứa', 'Kim loại đúc', 'Da trâu', 'Thủy tinh'], c: 0, e: "Đàn T'rưng gồm các ống tre nứa dài ngắn khác nhau xếp trên giá." },
+  { q: 'Nhạc cụ nào của người Ba Na có kết cấu đa dạng?', a: ['Cồng, chiêng', 'Đàn piano', 'Kèn saxophone', 'Trống jazz'], c: 0, e: 'Nhạc cụ đặc trưng của người Ba Na: cồng, chiêng với kết cấu đa dạng.' },
   { q: 'Công việc nào thường do phụ nữ Ba Na đảm nhiệm theo ấn phẩm?', a: ['Dệt vải', 'Đan chiếu và lưới', 'Rèn sắt', 'Làm nhà Rông'], c: 0, e: 'Phụ nữ dệt vải, đàn ông đan chiếu, lưới, các loại gùi, giỏ...' },
 ]
 

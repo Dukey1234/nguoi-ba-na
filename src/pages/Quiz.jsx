@@ -13,7 +13,7 @@ export default function Quiz() {
   const choose = (k) => { if (pick !== null) return; setPick(k); if (k === q.c) setScore((s) => s + 1) }
   const next = () => { if (i + 1 >= QUIZ.length) setDone(true); else { setI(i + 1); setPick(null) } }
   const reset = () => { setRound((r) => r + 1); setI(0); setPick(null); setScore(0); setDone(false) }
-  const msg = score >= 9 ? 'Xuất sắc! Bạn là chuyên gia về người Ba Na 🏆' : score >= 6 ? 'Rất tốt! Bạn hiểu khá nhiều về văn hóa Ba Na 🌿' : 'Hãy đọc thêm sách điện tử rồi thử lại nhé 📖'
+  const msg = `Bạn trả lời đúng ${score}/${QUIZ.length} câu.`
   return (
     <Page eyebrow="Góc tương tác" title="Trắc nghiệm vui: Người Ba Na" img="art/mat-troi.webp">
       <div className="card max-w-2xl mx-auto p-6">

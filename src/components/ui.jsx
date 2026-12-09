@@ -15,6 +15,16 @@ export const Page = ({ title, eyebrow, children, img }) => (
   </div>
 )
 
+/* Nhóm A: tranh tách chủ thể (nền trong suốt) – không khung.  Nhóm B: tranh có bối cảnh – khung card bo tròn. */
+export const Art = ({ src, alt = '', kind = 'A', className = '', imgClass = '' }) =>
+  kind === 'B' ? (
+    <figure className={'overflow-hidden rounded-2xl border border-[#e3cfa6] bg-white shadow-md ' + className}>
+      <img src={A(src)} alt={alt} loading="lazy" decoding="async" className={'block w-full h-auto ' + imgClass} />
+    </figure>
+  ) : (
+    <img src={A(src)} alt={alt} loading="lazy" decoding="async" className={'block w-full h-auto object-contain ' + className + ' ' + imgClass} />
+  )
+
 export const Crumb = ({ items }) => (
   <nav className="mx-auto max-w-6xl px-4 pt-4 text-sm text-ink/70" aria-label="breadcrumb">
     {items.map(([to, t], i) => <span key={t}>{i > 0 && ' › '}{to ? <Link className="hover:text-earth underline-offset-2 hover:underline" to={to}>{t}</Link> : <b>{t}</b>}</span>)}
@@ -38,7 +48,7 @@ export const VideoCard = ({ v }) => (
     <video controls preload="none" playsInline poster={A(v.poster)} className="w-full aspect-video bg-black">
       <source src={A(v.src)} type="video/mp4" />Trình duyệt của bạn không hỗ trợ video.
     </video>
-    <figcaption className="p-3"><h3 className="font-semibold text-earth">{v.title}</h3><p className="text-sm text-ink/70">{v.desc}</p></figcaption>
+    <figcaption className="p-3"><h3 className="font-semibold text-earth">{v.title}</h3>{v.desc && <p className="text-sm text-ink/70">{v.desc}</p>}</figcaption>
   </figure>
 )
 
