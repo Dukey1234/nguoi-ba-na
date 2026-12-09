@@ -1,0 +1,428 @@
+{
+ "bahnar": [
+  {
+   "n": 1,
+   "title": "Chê tô rô ơ dô rô đích hơi",
+   "page": 5
+  },
+  {
+   "n": 2,
+   "title": "Ê ay ơi",
+   "page": 6
+  },
+  {
+   "n": 3,
+   "title": "Tinh ơ pơ",
+   "page": 7
+  },
+  {
+   "n": 4,
+   "title": "Tơ dah lâm plei",
+   "page": 8
+  },
+  {
+   "n": 5,
+   "title": "Coong coong kinh ơ coong",
+   "page": 10
+  },
+  {
+   "n": 6,
+   "title": "Bôk tơ trương xô̆ xôn",
+   "page": 11
+  },
+  {
+   "n": 7,
+   "title": "Nar dru drang",
+   "page": 12
+  },
+  {
+   "n": 8,
+   "title": "Oh tep mă lâng",
+   "page": 13
+  },
+  {
+   "n": 9,
+   "title": "Gơih ăn đe linh gak năng",
+   "page": 15
+  },
+  {
+   "n": 10,
+   "title": "Wei rơ mo",
+   "page": 16
+  },
+  {
+   "n": 11,
+   "title": "Nĕ Tep tơ bri",
+   "page": 17
+  },
+  {
+   "n": 12,
+   "title": "Kơtĕh yăng ‘Noi peh ba",
+   "page": 18
+  },
+  {
+   "n": 13,
+   "title": "Bôk nhak bơ ngai lôch",
+   "page": 19
+  },
+  {
+   "n": 14,
+   "title": "Ier Ŏ",
+   "page": 20
+  },
+  {
+   "n": 15,
+   "title": "Tăng bu",
+   "page": 21
+  },
+  {
+   "n": 16,
+   "title": "Bĭ hơ nhŏ",
+   "page": 22
+  },
+  {
+   "n": 17,
+   "title": "Wei rĕch",
+   "page": 23
+  },
+  {
+   "n": 18,
+   "title": "Pơkăl iŏk ŏng",
+   "page": 24
+  },
+  {
+   "n": 19,
+   "title": "Inh oei tơ hnam minh mu",
+   "page": 25
+  },
+  {
+   "n": 20,
+   "title": "Tơhưng",
+   "page": 26
+  },
+  {
+   "n": 21,
+   "title": "Rong oh",
+   "page": 27
+  },
+  {
+   "n": 22,
+   "title": "Ko xợ",
+   "page": 28
+  },
+  {
+   "n": 23,
+   "title": "Nĕ nhâm oh ơi",
+   "page": 29
+  },
+  {
+   "n": 24,
+   "title": "Đak tih",
+   "page": 30
+  },
+  {
+   "n": 25,
+   "title": "Cheng ret",
+   "page": 31
+  },
+  {
+   "n": 26,
+   "title": "Plui chun pô mon chor",
+   "page": 32
+  },
+  {
+   "n": 27,
+   "title": "Xem đum",
+   "page": 33
+  },
+  {
+   "n": 28,
+   "title": "Plui chun chorơ",
+   "page": 34
+  }
+ ],
+ "vi": [
+  {
+   "n": 1,
+   "title": "Yêu anh khéo tay đan gùi",
+   "page": 5
+  },
+  {
+   "n": 2,
+   "title": "Đi hái rau rừng",
+   "page": 6
+  },
+  {
+   "n": 3,
+   "title": "Ru cháu",
+   "page": 7
+  },
+  {
+   "n": 4,
+   "title": "Sáng trên buôn",
+   "page": 8
+  },
+  {
+   "n": 5,
+   "title": "Múa vui",
+   "page": 10
+  },
+  {
+   "n": 6,
+   "title": "Đến trường thật vui",
+   "page": 11
+  },
+  {
+   "n": 7,
+   "title": "Phía chân đồi",
+   "page": 12
+  },
+  {
+   "n": 8,
+   "title": "Em ơi ngủ ngoan",
+   "page": 13
+  },
+  {
+   "n": 9,
+   "title": "Gửi người chiến sĩ biên cương",
+   "page": 15
+  },
+  {
+   "n": 10,
+   "title": "Chăn bò",
+   "page": 16
+  },
+  {
+   "n": 11,
+   "title": "Đừng ngủ rừng",
+   "page": 17
+  },
+  {
+   "n": 12,
+   "title": "Nàng ‘Noi giã gạo",
+   "page": 18
+  },
+  {
+   "n": 13,
+   "title": "Đưa ma",
+   "page": 19
+  },
+  {
+   "n": 14,
+   "title": "Gà gáy",
+   "page": 20
+  },
+  {
+   "n": 15,
+   "title": "Ống điếu",
+   "page": 21
+  },
+  {
+   "n": 16,
+   "title": "Nhũ lòng",
+   "page": 22
+  },
+  {
+   "n": 17,
+   "title": "Giữ chim",
+   "page": 23
+  },
+  {
+   "n": 18,
+   "title": "Ép duyên",
+   "page": 24
+  },
+  {
+   "n": 19,
+   "title": "Tôi ở nhà một mình",
+   "page": 25
+  },
+  {
+   "n": 20,
+   "title": "Tỏ tình",
+   "page": 26
+  },
+  {
+   "n": 21,
+   "title": "Trông em",
+   "page": 27
+  },
+  {
+   "n": 22,
+   "title": "Chiều tà",
+   "page": 28
+  },
+  {
+   "n": 23,
+   "title": "Đừng khóc em ơi",
+   "page": 29
+  },
+  {
+   "n": 24,
+   "title": "Mùa lũ",
+   "page": 30
+  },
+  {
+   "n": 25,
+   "title": "Ru em",
+   "page": 31
+  },
+  {
+   "n": 26,
+   "title": "Nhớ chuyện ngày xưa",
+   "page": 32
+  },
+  {
+   "n": 27,
+   "title": "Lời hẹn ước",
+   "page": 33
+  },
+  {
+   "n": 28,
+   "title": "Mình cùng vít cần",
+   "page": 34
+  }
+ ],
+ "en": [
+  {
+   "n": 1,
+   "title": "Skillfully knitting baskets",
+   "page": 5
+  },
+  {
+   "n": 2,
+   "title": "Going to pick wild vegetables",
+   "page": 6
+  },
+  {
+   "n": 3,
+   "title": "Lull granddaughter to sleep",
+   "page": 7
+  },
+  {
+   "n": 4,
+   "title": "Morning in the village",
+   "page": 8
+  },
+  {
+   "n": 5,
+   "title": "Have fun dancing together",
+   "page": 10
+  },
+  {
+   "n": 6,
+   "title": "Coming to school is ful",
+   "page": 11
+  },
+  {
+   "n": 7,
+   "title": "The foothills",
+   "page": 12
+  },
+  {
+   "n": 8,
+   "title": "Baby sleep well",
+   "page": 13
+  },
+  {
+   "n": 9,
+   "title": "To the Frontier soldier",
+   "page": 15
+  },
+  {
+   "n": 10,
+   "title": "Cow herding",
+   "page": 16
+  },
+  {
+   "n": 11,
+   "title": "Don't sleep in the forest",
+   "page": 17
+  },
+  {
+   "n": 12,
+   "title": "Miss 'Noi pounding rice",
+   "page": 18
+  },
+  {
+   "n": 13,
+   "title": "Sending off the dead",
+   "page": 19
+  },
+  {
+   "n": 14,
+   "title": "The Rooster Crows",
+   "page": 20
+  },
+  {
+   "n": 15,
+   "title": "Tobacco pipe",
+   "page": 21
+  },
+  {
+   "n": 16,
+   "title": "Voice of heart",
+   "page": 22
+  },
+  {
+   "n": 17,
+   "title": "Keep birds",
+   "page": 23
+  },
+  {
+   "n": 18,
+   "title": "Forced love",
+   "page": 24
+  },
+  {
+   "n": 19,
+   "title": "I'm home alone",
+   "page": 25
+  },
+  {
+   "n": 20,
+   "title": "Confess love",
+   "page": 26
+  },
+  {
+   "n": 21,
+   "title": "Baby care",
+   "page": 27
+  },
+  {
+   "n": 22,
+   "title": "Sunset",
+   "page": 28
+  },
+  {
+   "n": 23,
+   "title": "Don't cry baby",
+   "page": 29
+  },
+  {
+   "n": 24,
+   "title": "Flood season",
+   "page": 30
+  },
+  {
+   "n": 25,
+   "title": "Lull me",
+   "page": 31
+  },
+  {
+   "n": 26,
+   "title": "Remembering the past",
+   "page": 32
+  },
+  {
+   "n": 27,
+   "title": "Promise",
+   "page": 33
+  },
+  {
+   "n": 28,
+   "title": "Let's hold hands together",
+   "page": 34
+  }
+ ]
+}

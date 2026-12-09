@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@theme {
+  --color-paper: #FFFBF2; --color-paper2: #FBF5E6;
+  --color-earth: #C83E2B; --color-earth2: #B23A2A;
+  --color-forest: #3F6F28; --color-forest2: #5A8F3D;
+  --color-sun: #E8A838; --color-blush: #F4D7D0; --color-ink: #2B2118;
+  --font-serif: "Lora", Georgia, serif; --font-sans: "Be Vietnam Pro", system-ui, sans-serif;
+}
+html { scroll-behavior: smooth; }
+body { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-sans); line-height: 1.7; }
+h1,h2,h3 { font-family: var(--font-serif); }
+@layer components {
+.card { background:#fff; border:1px solid #ecdcc0; border-radius:1.1rem; box-shadow:0 4px 18px -8px rgba(120,70,20,.25); }
+.btn { display:inline-flex; align-items:center; gap:.5rem; padding:.6rem 1.1rem; border-radius:999px; font-weight:600; background:var(--color-earth); color:#fff; transition:.2s; cursor:pointer; border:0; }
+.btn:hover { background:var(--color-earth2); transform:translateY(-1px); }
+.btn.ghost { background:#fff; color:var(--color-earth); border:1.5px solid var(--color-earth); }
+.btn.green { background:var(--color-forest); } .btn.green:hover{ background:#2f5a1d; }
+}
+.wash { background: radial-gradient(circle at 15% 10%, #fff3cf 0, transparent 40%), radial-gradient(circle at 90% 0, #e4f0d6 0, transparent 35%), var(--color-paper); }
+.flip { perspective: 900px; } .flip-inner { position:relative; transition: transform .6s; transform-style:preserve-3d; }
+.flip.on .flip-inner { transform: rotateY(180deg); }
+.flip-face { backface-visibility:hidden; position:absolute; inset:0; }
+.flip-back { transform: rotateY(180deg); }
+@keyframes turnR { from { transform: perspective(1400px) rotateY(-14deg) translateX(30px); opacity:.2 } to { transform:none; opacity:1 } }
+@keyframes turnL { from { transform: perspective(1400px) rotateY(14deg) translateX(-30px); opacity:.2 } to { transform:none; opacity:1 } }
+.turn-next { animation: turnR .45s ease-out; } .turn-prev { animation: turnL .45s ease-out; }
+@keyframes fadeUp { from {opacity:0; transform:translateY(14px)} to {opacity:1; transform:none} }
+.fade-up { animation: fadeUp .6s ease both; }
+:focus-visible { outline:3px solid var(--color-sun); outline-offset:2px; }
